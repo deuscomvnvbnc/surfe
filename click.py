@@ -478,7 +478,7 @@ async def main():
                     print("Initial scrolling completed!")
                     
                     # Human-like interaction for random 50-80 seconds
-                    interaction_duration = random.randint(50, 80)
+                    interaction_duration = random.randint(30, 60)
                     await human_like_interaction(main_page, interaction_duration)
                     
                     print("Interaction completed, closing browser...")
